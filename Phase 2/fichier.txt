@@ -1,0 +1,10 @@
+TARGET = main.o
+SRC = main.cpp memory.cpp
+DEPS = main.hpp
+
+all:
+	g++ -Wall -Wextra $(SRC) -o $(TARGET)
+	python3 tests2.py ./$(TARGET)
+
+clean:
+	rm -f $(TARGET)

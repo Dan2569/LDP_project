@@ -1,0 +1,19 @@
+SETv a 150
+SETv b 130
+PUSH a
+ADDr a b
+PUSH a
+STORE 100 a
+STORE 101 b
+POP c
+PRINT c
+POP d
+PRINT d
+LOAD 100 b
+IFNZ b
+PRINT b
+LOAD 101 a
+PRINT a
+SUBr b b
+IFNZ b
+PRINT b
